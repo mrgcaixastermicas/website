@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+  <rect width="100%" height="100%" fill="#fff8f0"/>
+  <text x="20" y="40" font-family="Inter, sans-serif" font-size="28" fill="#7a4b2b">Churrasco — cenário</text>
+  <circle cx="120" cy="220" r="50" fill="#f4a261"/>
+  <rect x="220" y="180" width="120" height="80" rx="8" fill="#cfecec" stroke="#0b6b6b" />
+</svg>

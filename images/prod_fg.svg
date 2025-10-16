@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="220" viewBox="0 0 300 220">
+  <rect width="100%" height="100%" fill="transparent"/>
+  <rect x="30" y="50" width="240" height="120" rx="10" fill="#cfecec" stroke="#0b6b6b" stroke-width="4"/>
+  <text x="150" y="120" font-family="Inter, sans-serif" font-size="20" text-anchor="middle" fill="#0b6b6b">Caixa Térmica Inox</text>
+</svg>
